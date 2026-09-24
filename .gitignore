@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Build output
+build/
+build_*/
+dist/
+dist */
+*.spec.bak
+
+# Local config, secrets, logs
+.env
+.env.*
+*.log
+settings.local.json
+.claude/
+.superpowers/
+
+# Output data (never commit real exports)
+output/
+*.csv
+*.xlsx
+
+# Real portal exports, reference outputs and captures (never commit)
+Raw Data/
+Expected Output/
+live/
+recon/
+recon-archive/
+smoke_out/
+verify_out/
+portal_users.json
+scratch_*.txt
+docs/*.html
+*.pdf
