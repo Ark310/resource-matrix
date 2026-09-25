@@ -11,6 +11,10 @@
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![Built with Claude Code](https://img.shields.io/badge/Built%20with-Claude%20Code-d97757?logo=anthropic)
 
+<!-- showcase:banner:start -->
+> 🧭 Part of **Abdul Raqeeb Khatri's portfolio**: [📂 Hub](https://github.com/Ark310/portfolio) · [🌐 Site](https://ark310.github.io) · [💼 Experience](https://github.com/Ark310/experience)
+<!-- showcase:banner:end -->
+
 > 🧩 Now also part of [reporting-tools-suite](https://github.com/Ark310/reporting-tools-suite), the unified desktop app.
 
 ## Overview
@@ -29,6 +33,20 @@ Much of the work was forensic: proving which source is right. Along the way it f
 the portal's own report charged every person a flat three public holidays in a month where
 their location had two, double-counted holidays inside leave ranges, and that one widely
 used export repeats each ticket's lifetime hours on every sprint row.
+
+<!-- showcase:why-impact:start -->
+## 💡 Why I Built It
+
+An engineering manager wanted one screen for capacity, logged hours, sprint plans and unplanned work, but the portal's exports disagreed with each other and with its own screens.
+
+## 📈 Impact
+
+- One screen and a one-click PDF answer capacity questions for any month.
+- Found that the portal's own report charged a flat three holidays where a location had two, double-counted holidays inside leave, and repeated lifetime hours on every sprint row.
+- Reconciled 448 person-months and fixed leave paging that had stopped at 100 of 1,028 records.
+
+`510 tests` · `448 person-months reconciled`
+<!-- showcase:why-impact:end -->
 
 ## Features
 
@@ -169,6 +187,14 @@ set the rules the report must follow and decided which source to trust.
 ## License
 
 [MIT](LICENSE) © 2026 Abdul Raqeeb Khatri
+
+<!-- showcase:footer:start -->
+---
+
+<p align="center"><a href="https://github.com/Ark310/portfolio">← Back to the portfolio hub</a> · <a href="https://ark310.github.io">Interactive site</a> · <a href="https://github.com/Ark310/experience">Experience</a></p>
+
+**Related projects:** [Weekly Time Reports](https://github.com/Ark310/weekly-time-reports) · [Support Portal Dashboard Widgets](https://github.com/Ark310/support-portal-dashboard-widgets) · [Weekly Ticket Status Reporter](https://github.com/Ark310/weekly-ticket-status-reporter)
+<!-- showcase:footer:end -->
 
 ## Author
 
