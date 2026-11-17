@@ -11,6 +11,8 @@
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![Built with Claude Code](https://img.shields.io/badge/Built%20with-Claude%20Code-d97757?logo=anthropic)
 
+> 🧩 Now also part of [reporting-tools-suite](https://github.com/Ark310/reporting-tools-suite), the unified desktop app.
+
 ## Overview
 
 An engineering manager wanted one screen that answers, for any month: how much could each
@@ -158,7 +160,7 @@ finding had to be rediscovered.
   probes against the portal)
 - **510** tests passing, plus 22 that run against real exports when present
 - About **6,800** lines in the `rmx` package and **17,600** lines of Python overall, across 93 files
-- **16** reconstructed commits covering one month of work, versions up to 1.6.1
+- **16** reconstructed commits covering one month of work, versions up to 1.6.1, plus the portal report text as saved on 30 Sep (`Resource Matrix monthly v2 (fast).txt`)
 
 Claude did the reconciliation grunt work (running both sources over hundreds of
 person-months and explaining every difference) and wrote the code and tests; the human side
